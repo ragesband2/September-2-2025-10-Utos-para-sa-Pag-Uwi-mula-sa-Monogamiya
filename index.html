@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Utos para sa Pag-Uwi mula sa Monogamiya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .table-row {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .table-row:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .image-container {
+            display: none;
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+        
+        .image-container img {
+            width: 100%;
+            height: auto;
+            transition: filter 2s ease-in-out;
+        }
+        
+        .glow-effect {
+            animation: colorCycle 3s infinite alternate;
+        }
+        
+        @keyframes colorCycle {
+            0% { box-shadow: 0 0 20px #ff0080; }
+            25% { box-shadow: 0 0 30px #00ff80; }
+            50% { box-shadow: 0 0 40px #8000ff; }
+            75% { box-shadow: 0 0 35px #ff8000; }
+            100% { box-shadow: 0 0 45px #0080ff; }
+        }
+        
+        .voice-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #22c55e;
+            margin-left: 8px;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        
+        .commandment-number {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="p-4">
+    <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-2xl p-6 my-8">
+        <h1 class="text-3xl font-bold text-center mb-8 text-gray-800">10 Utos para sa Pag-Uwi mula sa Monogamiya</h1>
+        
+        <div class="overflow-x-auto">
+            <table class="w-full border-collapse">
+                <tbody>
+                    <!-- Utos 1 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="1">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">1</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Tanggaling ang Monogamiya</h3>
+                            <p class="text-gray-600 mt-1">Huwag nang hanapin ang eksklusibong, isa-sa-isa na relasyon. Tinanggap ang hindi-monogamiyang istruktura tulad ng poligamiya.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                    
+                    <!-- Utos 2 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="2">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">2</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Pahalagahan ang Bagong Koneksyon</h3>
+                            <p class="text-gray-600 mt-1">Fokusin ang pagbuo ng relasyon sa iba, huwag na manatiling nakasentro sa dating na umalis na.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                    
+                    <!-- Utos 3 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="3">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">3</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Iginuhit ang mga Hangganan</h3>
+                            <p class="text-gray-600 mt-1">Igalang ang mutwal na kasunduan; iwasan ang pagpilit ng kapitanasan kung may ikatlong partido.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                    
+                    <!-- Utos 4 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="4">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">4</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Iwasan ang Pagkakasundo</h3>
+                            <p class="text-gray-600 mt-1">Kung ang dating ay humahanap ng monogamiya o bigamiya, huwag na magbalik - mayroong ibang opsyon.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                    
+                    <!-- Utos 5 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="5">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">5</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Magbigay ng Paggawa sa Sarili</h3>
+                            <p class="text-gray-600 mt-1">Gamitin ang panahon at lakas upang bumuo ng kayamanan, kaalaman o bagong relasyon sa halip na manatiling nakasentro sa nakaraan.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                    
+                    <!-- Utos 6 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="6">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">6</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Tinanggap ang Hindi-Monogamiya</h3>
+                            <p class="text-gray-600 mt-1">Piliin ang poligamiya/konsubinato bilang malusog na alternatibo sa pang-aaksahang.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                    
+                    <!-- Utos 7 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="7">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">7</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Ipinahalaga ang Intelektuwal sa Halip na Romantiko</h3>
+                            <p class="text-gray-600 mt-1">Pahalagahan ang koneksyong intelektuwal at karaniwang layunin sa halip na emosyonal na dependensya.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                    
+                    <!-- Utos 8 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="8">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">8</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Manatiling Malaya</h3>
+                            <p class="text-gray-600 mt-1">Manatiling independyente; huwag kompromiso ang iyong mga halaga para sa mga inaasahan ng iba.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                    
+                    <!-- Utos 9 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="9">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">9</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Tanggapin ang Nakaraang Sakit</h3>
+                            <p class="text-gray-600 mt-1">Ikinilala ang sakit pero tumanggi na tukuyin ng ito - lumipat pasulong nang matapat.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                    
+                    <!-- Utos 10 -->
+                    <tr class="table-row border-b border-gray-200" data-commandment="10">
+                        <td class="py-4 px-6 text-center">
+                            <span class="commandment-number">10</span>
+                        </td>
+                        <td class="py-4 px-6">
+                            <h3 class="font-semibold text-lg">Komitus sa Iyong Landas</h3>
+                            <p class="text-gray-600 mt-1">Stick sa mga ideyal na hindi-monogamo; tanggihan ang lipunan na presyon na "tumigil" para sa monogamiya.</p>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Image Container -->
+        <div id="imageContainer" class="mt-6 hidden">
+            <img id="dynamicImage" src="" alt="Commandment Visualization" class="rounded-lg shadow-lg w-full max-h-96 object-cover">
+        </div>
+    </div>
+
+    <script>
+        // Speech Synthesis Setup
+        const synth = window.speechSynthesis;
+        let currentUtterance = null;
+
+        // Commandment Images and Texts
+        const commandmentData = {
+            1: {
+                image: "https://picsum.photos/seed/commandment1/800/400.jpg",
+                text: "Ang unang hakbang ay tanggaling ang paniniwala sa monogamiya. Lumipat sa mas malawak na perspektiba ng relasyon."
+            },
+            2: {
+                image: "https://picsum.photos/seed/commandment2/800/400.jpg",
+                text: "Pahalagahan ang bagong oportunidad sa pagbuo ng koneksyon. Huwag na manatiling nakasentro sa nakaraan."
+            },
+            3: {
+                image: "https://picsum.photos/seed/commandment3/800/400.jpg",
+                text: "Iginuhit ang mga hangganan ay mahalaga. Respetuhin ang mga desisyon ng bawat tao."
+            },
+            4: {
+                image: "https://picsum.photos/seed/commandment4/800/400.jpg",
+                text: "Maging matatag sa iyong desisyon. Huwag balikan ang nakaraan kung ito ay hindi nakakatuwa."
+            },
+            5: {
+                image: "https://picsum.photos/seed/commandment5/800/400.jpg",
+                text: "Gamitin ang panahon para sa personal na pag-unlad. Bumuo ng iyong sariling mundo."
+            },
+            6: {
+                image: "https://picsum.photos/seed/commandment6/800/400.jpg",
+                text: "Tinanggap ang hindi-monogamiya bilang isang normal na opsyon. Magkaroon ng bukas na isip."
+            },
+            7: {
+                image: "https://picsum.photos/seed/commandment7/800/400.jpg",
+                text: "Ang intelektuwal na koneksyon ay mas malakas kaysa sa romantikong pagnanais lamang."
+            },
+            8: {
+                image: "https://picsum.photos/seed/commandment8/800/400.jpg",
+                text: "Manatiling malaya at independyente. Ang iyong halaga ay dapat palaging una."
+            },
+            9: {
+                image: "https://picsum.photos/seed/commandment9/800/400.jpg",
+                text: "Tanggapin ang mga sakit ngunit huwag silang ipagyayabang. Lumipat pasulong nang matapat."
+            },
+            10: {
+                image: "https://picsum.photos/seed/commandment10/800/400.jpg",
+                text: "Komitus sa iyong pinaniniwalaan. Huwag payagan ang lipunan na magsabi kung ano ang tama para sa iyo."
+            }
+        };
+
+        // Add click event listeners to table rows
+        document.querySelectorAll('.table-row').forEach(row => {
+            row.addEventListener('click', function() {
+                const commandmentNumber = this.getAttribute('data-commandment');
+                const data = commandmentData[commandmentNumber];
+                
+                // Show image
+                const imageContainer = document.getElementById('imageContainer');
+                const dynamicImage = document.getElementById('dynamicImage');
+                
+                imageContainer.classList.remove('hidden');
+                dynamicImage.src = data.image;
+                dynamicImage.classList.add('glow-effect');
+                
+                // Apply visual effects
+                setTimeout(() => {
+                    dynamicImage.style.filter = 'hue-rotate(90deg) saturate(1.5)';
+                }, 100);
+                
+                setTimeout(() => {
+                    dynamicImage.style.filter = 'hue-rotate(180deg) saturate(2)';
+                }, 1200);
+                
+                setTimeout(() => {
+                    dynamicImage.style.filter = 'hue-rotate(270deg) saturate(1.5)';
+                }, 2400);
+                
+                // Read text aloud
+                readTextAloud(data.text);
+            });
+        });
+
+        // Function to read text aloud
+        function readTextAloud(text) {
+            // Cancel previous utterance if exists
+            if (currentUtterance) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'tl-PH'; // Tagalog language setting
+            utterance.rate = 0.9; // Slightly slower for better understanding
+            utterance.pitch = 1.1; // Slightly higher pitch
+            
+            // Add voice indicator
+            const voiceIndicator = document.createElement('span');
+            voiceIndicator.className = 'voice-indicator';
+            document.body.appendChild(voiceIndicator);
+            
+            utterance.onstart = () => {
+                console.log('Starting voice narration...');
+            };
+            
+            utterance.onend = () => {
+                console.log('Voice narration finished');
+                voiceIndicator.remove();
+            };
+            
+            utterance.onerror = (event) => {
+                console.error('Speech synthesis error:', event);
+                voiceIndicator.remove();
+            };
+            
+            currentUtterance = utterance;
+            synth.speak(utterance);
+        }
+
+        // Add smooth scrolling for better UX
+        document.querySelectorAll('.table-row').forEach(row => {
+            row.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector('#imageContainer').scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'nearest'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
